@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" width="800" height="580">
+  <rect width="800" height="580" fill="#FAF9F6" />
+
+  <!-- Title -->
+  <text x="400" y="42" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2937">
+    Three Concentric Layers of Inference Engineering
+  </text>
+
+  <!-- Outer Ring: Tooling Layer -->
+  <circle cx="400" cy="305" r="235" fill="#F3F4F6" stroke="#1F2937" stroke-width="2" />
+  <text x="400" y="108" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2937">
+    Ring 3: Tooling Layer
+  </text>
+  <text x="400" y="128" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-style="italic" fill="#4B5563">
+    "What lets me ship?"
+  </text>
+  <text x="400" y="512" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4B5563">
+    vLLM · SGLang · TensorRT-LLM · Ray Serve · llama.cpp
+  </text>
+
+  <!-- Middle Ring: Infrastructure Layer -->
+  <circle cx="400" cy="305" r="165" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" />
+  <text x="400" y="176" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2937">
+    Ring 2: Infrastructure Layer
+  </text>
+  <text x="400" y="196" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-style="italic" fill="#2563EB">
+    "How do we serve a million users?"
+  </text>
+  <text x="400" y="446" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E40AF">
+    Parallelism · Disaggregation · Replication · Routing
+  </text>
+
+  <!-- Inner Ring: Runtime Layer -->
+  <circle cx="400" cy="305" r="98" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5" />
+  <text x="400" y="282" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#9A3412">
+    Ring 1: Runtime Layer
+  </text>
+  <text x="400" y="304" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-style="italic" fill="#C2410C">
+    "How fast can ONE GPU go?"
+  </text>
+  <text x="400" y="330" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#7C2D12">
+    Attention · KV Cache
+  </text>
+  <text x="400" y="347" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#7C2D12">
+    Quantization · Batching
+  </text>
+
+  <!-- Footer Note -->
+  <text x="400" y="564" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" fill="#6B7280">
+    Master the inner ring first. Every outer ring builds on the hardware physics inside it.
+  </text>
+</svg>
